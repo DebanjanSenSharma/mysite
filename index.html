@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debanjan Sen Sharma | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <span class="neon-text">D</span>SS
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#education">Education</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+                <p class="greeting">Hi, I am</p>
+                <h1 class="name glow-text">Debanjan Sen Sharma</h1>
+                <h2 class="title">
+                    <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="description">
+                    Full-Stack Developer & Cybersecurity Enthusiast bridging the gap between innovative platform development and robust network security.
+                </p>
+                <div class="cta-buttons">
+                    <a href="mailto:sensarmadebanjan@gmail.com" class="btn primary-btn">Contact Me</a>
+                    <a href="https://github.com/DebanjanSenSharma" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/debanjan-sensarma-lpu" target="_blank" class="btn secondary-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-decoration">
+                <div class="profile-img-container">
+                    <div class="glow-ring"></div>
+                    <img src="profile.jpg" alt="Debanjan Sen Sharma" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title reveal">Technical <span class="neon-text">Arsenal</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category glass-card reveal tilt-card">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-tags">
+                        <span>C/C++</span><span>Python</span><span>Java</span><span>Shell Scripting</span><span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card reveal tilt-card" style="transition-delay: 100ms;">
+                    <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span>HTML</span><span>CSS</span><span>Node.js</span><span>React.js</span><span>JavaScript</span><span>Dart</span><span>Flutter</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card reveal tilt-card" style="transition-delay: 200ms;">
+                    <h3><i class="fas fa-database"></i> Databases & Tools</h3>
+                    <div class="skill-tags">
+                        <span>MongoDB</span><span>Vercel</span><span>Wireshark</span><span>Burp Suite</span><span>MySQL</span><span>Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card reveal tilt-card" style="transition-delay: 300ms;">
+                    <h3><i class="fas fa-microchip"></i> CS Fundamentals</h3>
+                    <div class="skill-tags">
+                        <span>Operating Systems</span><span>Computer Networks</span><span>OOP</span><span>System Design</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card reveal tilt-card" style="transition-delay: 400ms;">
+                    <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span>Time Management</span><span>Analytical Thinking</span><span>Problem-Solving</span><span>Emotional Intelligence</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title reveal">Work <span class="neon-text">Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card tilt-card">
+                        <div class="timeline-header">
+                            <h3>Cybersecurity Summer Training Program</h3>
+                            <span class="date">May 2025 (60 Days)</span>
+                        </div>
+                        <h4 class="company">Lovely Professional University</h4>
+                        <ul class="experience-details">
+                            <li>Performed <strong>20+ hands-on labs</strong> covering ethical hacking methodologies and penetration testing techniques.</li>
+                            <li>Applied network security, digital forensics, and incident response.</li>
+                            <li>Worked on attack-defense labs and security assessment tasks aligned with modern cybersecurity standards.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card tilt-card">
+                        <div class="timeline-header">
+                            <h3>Freelancer | Full-Stack Developer</h3>
+                            <span class="date">Jun – Nov 2025</span>
+                        </div>
+                        <h4 class="company">
+                            <a href="https://makhmali.dotpe.in" target="_blank" style="color: inherit; transition: color 0.2s ease;" onmouseover="this.style.color='var(--primary-cyan)'" onmouseout="this.style.color='inherit'">
+                                Makhmali Fresh <i class="fas fa-external-link-alt" style="font-size: 0.8em; margin-left: 5px;"></i>
+                            </a>
+                        </h4>
+                        <ul class="experience-details">
+                            <li>Built a <strong>full-stack meat-delivery platform</strong> serving <strong>500+ users</strong>, with secure authentication and optimized backend APIs.</li>
+                            <li>Reduced API response time by <strong>~35%</strong> using caching and backend optimization.</li>
+                            <li>Executed real-time order processing handling <strong>100+ daily orders</strong> with automated dispatch logic.</li>
+                            <li>Improved system reliability with fault-tolerant design, reducing downtime by <strong>~25%</strong> during peak hours.</li>
+                        </ul>
+                        <div class="tech-stack-mini">
+                            <span>Next.js</span><span>Node.js</span><span>Redis</span><span>RabbitMQ</span><span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title reveal">Featured <span class="neon-text">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal tilt-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="Github Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3>Firewall Development using PyShark</h3>
+                    <p class="project-desc">
+                        Custom firewall detecting and mitigating TCP/UDP flood attacks using PyShark. Built an admin dashboard for real-time traffic monitoring and enforced rule-based filtering. Built machine learning models on network traffic to identify anomalies.
+                    </p>
+                    <div class="tech-stack-mini">
+                        <span>PyShark</span><span>Python</span><span>Machine Learning</span><span>TCP/UDP</span><span>Security</span>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card reveal tilt-card" style="transition-delay: 150ms;">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-hand-paper"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="Github Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3>Hand Sign Recognition</h3>
+                    <p class="project-desc">
+                        Facilitated a 10,000+ image dataset for diverse training data. Applied NLP and OCR preprocessing for sign classification. Achieved 88.6% accuracy in detecting and classifying hand signs with deep learning models.
+                    </p>
+                    <div class="tech-stack-mini">
+                        <span>Python</span><span>OpenCV</span><span>TensorFlow</span><span>Computer Vision</span><span>NLP</span><span>OCR</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certificates -->
+        <section id="achievements" class="section">
+            <h2 class="section-title reveal">Achievements & <span class="neon-text">Certifications</span></h2>
+            
+            <div class="cert-achieve-container">
+                <div class="certifications reveal">
+                    <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="certs/fullstack.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> Full Stack Web Development Bootcamp
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="certs/cybersecurity.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> Google Cybersecurity Professional Certificate - Google
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="certs/play-it-safe.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> The Complete Ethical Hacking Course
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="certs/ccna.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> Network Security Training & CCNA Certification (6 Weeks)
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="certs/wireshark.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> Wireshark: Packet Analysis and Ethical Hacking
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="certs/hardware-os.jpg" target="_blank" class="cert-link">
+                                <i class="fas fa-award"></i> Introduction to Hardware and Operating Systems - IBM
+                                <i class="fas fa-external-link-alt link-icon"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="achievements reveal" style="transition-delay: 200ms;">
+                    <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                    <div class="achievement-cards">
+                        <div class="achievement-card glass-card">
+                            <i class="fas fa-users-cog achievement-icon"></i>
+                            <p>Led a 4-member team at <strong>Hack4Bengal</strong>, reaching the final round among 100+ teams. <span class="ach-date">(Jun'25)</span></p>
+                        </div>
+                        <div class="achievement-card glass-card">
+                            <i class="fas fa-medal achievement-icon"></i>
+                            <p><strong>Governor-Awarded Scout</strong> (West Bengal). <span class="ach-date">(Feb'22)</span></p>
+                        </div>
+                        <div class="achievement-card glass-card">
+                            <i class="fas fa-search-plus achievement-icon"></i>
+                            <p>Actively researching <strong>firewall systems</strong>, network security, and threat detection algorithms. <span class="ach-date">(Jan'24)</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2 class="section-title reveal">Educational <span class="neon-text">Journey</span></h2>
+            <div class="education-grid">
+                <div class="edu-card glass-card reveal tilt-card">
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                    <div class="edu-details">
+                        <h3>Lovely Professional University</h3>
+                        <p class="degree">B.Tech - Computer Science and Engineering</p>
+                        <p class="location-score">Punjab, India | CGPA: 7.00</p>
+                        <span class="edu-date">Aug 2023 - Present</span>
+                    </div>
+                </div>
+                <div class="edu-card glass-card reveal tilt-card" style="transition-delay: 150ms;">
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    <div class="edu-details">
+                        <h3>St Augustine's Days School</h3>
+                        <p class="degree">ICSE Board</p>
+                        <p class="location-score">Kolkata, West Bengal | Percentage: 87%</p>
+                        <span class="edu-date">2021</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-logo"><span class="neon-text">D</span>SS</div>
+            <div class="footer-social">
+                <a href="https://github.com/DebanjanSenSharma" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/debanjan-sensarma-lpu" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:sensarmadebanjan@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2025 Debanjan Sen Sharma. Designed & Built with <span class="neon-text">Cyber Vibes</span>.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
